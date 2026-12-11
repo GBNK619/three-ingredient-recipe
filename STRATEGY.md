@@ -23,3 +23,7 @@ Choices behind the line:
 The program itself is deliberately plain: it validates the line against
 the gate, writes it as UTF-8 to the output directory, reads it back, and
 validates again, so what is judged is exactly what was intended.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 152 characters, one line, within the 1-160 gate.
